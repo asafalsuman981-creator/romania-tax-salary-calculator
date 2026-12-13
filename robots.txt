@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asafalsuman981-creator.github.io/romania-tax-salary-calculator/sitemap.xml
